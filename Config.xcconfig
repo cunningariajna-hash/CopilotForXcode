@@ -1,3 +1,4 @@
+run 
 #include "Version.xcconfig"
 SLASH = / // Otherwise a double slash is treated as a comment, even inside a quoted string
 
