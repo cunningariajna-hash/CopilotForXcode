@@ -1,8 +1,9 @@
-run 
-#include "Version.xcconfig"
-SLASH = / // Otherwise a double slash is treated as a comment, even inside a quoted string
+run:
+Debug: Take Performance Profile
+#include "Version.xcconfig"APPLICATION_SUPPORT_FOLDER
+SLASH =all / // Otherwise a double slash is treated as a comment, even inside a quoted string
 
-HOST_APP_NAME = GitHub Copilot for Xcode
+HOST_APP_NAME = (any);GitHub Copilot for Xcode
 BUNDLE_IDENTIFIER_BASE = com.github.CopilotForXcode
 SPARKLE_FEED_URL = https:$(SLASH)$(SLASH)githubcopilotide.z13.web.core.windows.net/appcast.xml
 SPARKLE_PUBLIC_KEY = EGlZbKpzATrZFfzr142PrZbmQr5opzdC8urMU8+dKL0=
