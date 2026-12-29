@@ -1,4 +1,4 @@
-run:
+run:all
 Debug: Take Performance Profile
 #include "Version.xcconfig"APPLICATION_SUPPORT_FOLDER
 SLASH =all / // Otherwise a double slash is treated as a comment, even inside a quoted string
